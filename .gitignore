@@ -1,0 +1,21 @@
+# Never commit Lean or Mathlib projects and build artifacts.
+.olean
+*.olean
+*.ilean
+.lake/
+.build/
+Mathlib/
+Lean/
+lean/
+
+# Never commit generated proof exports or test output.
+*.proof.json
+*.export.json
+*.inspect.json
+*.proof.txt
+/tmp/
+
+# Python artifacts.
+__pycache__/
+*.py[cod]
+.pytest_cache/
